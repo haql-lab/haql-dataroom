@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "haql-dataroom"
+description = "A&D dataroom QC scrubber for oil and gas acquisitions. Cross-checks the seller's production, well master, RRC-reported volumes, revenue statements, severance-tax lines and LAS well-log headers before a deal closes. Offline, deterministic, findings traceable to the row."
+readme = "README.md"
+requires-python = ">=3.9"
+dynamic = ["version"]
+authors = [{ name = "haql" }]
+license = { file = "LICENSE" }
+keywords = ["oil", "gas", "acquisition", "divestiture", "dataroom", "due-diligence", "las", "data-quality"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: Other/Proprietary License",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Financial and Insurance Industry",
+]
+
+[project.scripts]
+haql-dataroom = "haql_dataroom.cli:main"
+
+[project.urls]
+Homepage = "https://haql.github.io/"
+Issues = "mailto:no1mlengineer234@gmail.com"
+
+[tool.hatch.version]
+path = "haql_dataroom/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["haql_dataroom"]
+
+[dependencies]
+haql-qc = ">=0.4.1"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "ruff>=0.6.0",
+    "mypy>=1.10.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_redundant_casts = true
+warn_unused_ignores = true
+strict = false
+mypy_path = "../volve-qc"
+
+[[tool.mypy.overrides]]
+module = "haql_qc.*"
+ignore_errors = true
