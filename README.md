@@ -115,6 +115,7 @@ well identity, so memory tracks distinct wells and months rather than raw rows.
 
 ## License
 
-Proprietary. Requires a signed HAQL1 license token (see `--license-status`).
-Free evaluation tier runs unlicensed; distribution builds should pass
-`--require-license`.
+MIT. See [`LICENSE`](LICENSE).
+
+The CLI includes an optional signed license-key activation flow
+(`--license-status`); unlicensed evaluation runs normally.

@@ -1,60 +1,21 @@
-A&D dataroom QC scrubber — Proprietary License
-Copyright (c) 2026 haql
+MIT License
 
-All rights reserved.
+Copyright (c) 2026 haql (https://github.com/haql-lab)
 
-NOTICE: haql-dataroom is proprietary software. It depends on the haql-qc
-package, which is also proprietary; running either requires a license key issued
-by the Licensor, and the restrictions in Section 2 apply to the source as well
-as the binary.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-------------------------------------------------------------------------------
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-1. GRANT OF RIGHTS
-
-Subject to the terms below, the Licensor grants you a limited, non-exclusive,
-non-transferable, revocable right to use haql-dataroom (the "Software") solely
-for your own internal business operations, including evaluating assets you are
-considering acquiring. No other rights are granted.
-
-2. RESTRICTIONS
-
-You may not:
-  a) distribute, sublicense, or make the Software available to any third party
-     as a hosted service or otherwise, without the Licensor's prior written
-     consent;
-  b) remove, alter, or obscure any proprietary notices or license tokens;
-  c) use the Software to provide consulting, expert-witness, or data-processing
-     services to third parties without a separate field-specific work
-     agreement;
-  d) circumvent or attempt to circumvent the license verification;
-  e) resell findings produced by the Software as a product without the
-     Licensor's prior written consent;
-  f) use the Software to perform due diligence on a seller's dataroom on behalf
-     of a party other than your own organization without a per-engagement
-     license.
-
-3. DISCLAIMER OF WARRANTY
-
-The Software is provided "as is", without warranty of any kind, express or
-implied, including but not limited to the warranties of merchantability,
-fitness for a particular purpose, and non-infringement.
-
-4. LIMITATION OF LIABILITY
-
-The Software does not appraise assets, does not establish reserves, and is not
-legal, accounting, engineering, or investment advice. Findings are data
-consistency observations only. The Licensor shall not be liable for any claim,
-damages, or other liability arising from use of the Software, including any
-acquisition decision, valuation, or reserve estimate made in reliance on it.
-The Buyer remains solely responsible for its own technical and commercial
-evaluation of any asset.
-
-5. TERMINATION
-
-This license terminates automatically if you breach any term, or upon expiry of
-the signed license token.
-
-6. GOVERNING LAW
-
-This license is governed by the laws of the State of Texas.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

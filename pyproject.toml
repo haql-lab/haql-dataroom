@@ -8,7 +8,7 @@ description = "A&D dataroom QC scrubber for oil and gas acquisitions. Cross-chec
 readme = "README.md"
 requires-python = ">=3.9"
 dynamic = ["version"]
-authors = [{ name = "haql" }]
+authors = [{ name = "haql", url = "https://github.com/haql-lab" }]
 license = { file = "LICENSE" }
 keywords = ["oil", "gas", "acquisition", "divestiture", "dataroom", "due-diligence", "las", "data-quality"]
 classifiers = [
@@ -18,7 +18,7 @@ classifiers = [
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
-  "License :: Other/Proprietary License",
+  "License :: OSI Approved :: MIT License",
   "Intended Audience :: Science/Research",
   "Intended Audience :: Financial and Insurance Industry",
 ]
@@ -27,8 +27,9 @@ classifiers = [
 haql-dataroom = "haql_dataroom.cli:main"
 
 [project.urls]
-Homepage = "https://haql.github.io/"
-Issues = "mailto:no1mlengineer234@gmail.com"
+Homepage = "https://github.com/haql-lab/haql-dataroom"
+Repository = "https://github.com/haql-lab/haql-dataroom"
+Issues = "https://github.com/haql-lab/haql-dataroom/issues"
 
 [tool.hatch.version]
 path = "haql_dataroom/_version.py"
@@ -37,7 +38,7 @@ path = "haql_dataroom/_version.py"
 packages = ["haql_dataroom"]
 
 [dependencies]
-haql-qc = ">=0.4.1"
+haql-qc = ">=0.5.0"
 
 [project.optional-dependencies]
 dev = [
